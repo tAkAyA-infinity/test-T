@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>合同会社セールスエージェンシー</title>
+        <meta name="viewport" content="width=device-width, initial-scale-1.0">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+
+        <header class="header">
+            <div class="company-name">合同会社セールスエージェンシー</div>
+
+            <!-- PC用メニュー -->
+             <nav class="pc-nav">
+                <a href="#mission">Mission</a>
+                <a href="#vision">Vision</a>
+                <a href="#service">事業紹介</a>
+                <a href="#company">会社概要</a>
+                <a href="contact.html">お問い合わせ</a>
+             </nav>
+            
+            <!-- スマホ用メニューボタン -->
+             <button class="menu-btn" id="menuBtn">≡</button>
+        </header>
+
+        <!-- メニュー（スマホ用） -->
+         <div class="overlay" id="overlay"></div>
+         <nav class="menu" id="menu">
+            <div class="menu-header">
+                <div class="logo">合同会社セールスエージェンシー</div>
+                <button class="close-btn" id="closeBtn">✕</button>
+            </div>
+            <ul>
+                <li><a href="#mission">Mission</a></li>
+                <li><a href="#vision">Vision</a></li>
+                <li><a href="#service">事業紹介</a></li>
+                <li><a href="#company">会社概要</a></li>
+                <li><a href="contact.html">お問い合わせ</a></li>
+            </ul>
+         </nav>
+        
+        <section class="hero">
+            <div class="hero-inner">
+                <span class="hero-subtitle">Sales Excellence</span>
+                <h1>
+                    加速する、<br>
+                    営業のプロフェッショナル集団
+                </h1>
+                <p>
+                    「売れる仕組み」を科学し、貴社の事業成長を最短距離で実現します。   
+                </p>
+                <a href="#service" class="hero-btn">事業内容を見る</a>
+            </div>
+        </section>
+        
+        <main>
+            <section class="mv-section">
+
+                <div class="mv-card" id="mission">
+                    <div class="mv-image">
+                        <img src="images/mission.jpg" alt="Mission">
+                    </div>
+                    <div class="mv-content">
+                        <h2>Mission</h2>
+                        <p>
+                          「価値あるプロダクトを、必要とするすべての人へ」<br>
+                          優れた技術やサービスが埋もれてしまう損失をなくします。<br>
+                          私たちは、作り手の情熱と市場のニーズを最短距離でつなぐ<br>
+                          架け橋となります。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mv-card" id="vision">
+                    <div class="mv-image">
+                        <img src="images/vision.jpg" alt="Vision">
+                    </div>
+                    <div class="mv-content">
+                        <h2>Vision</h2>
+                        <p>
+                          「営業を科学し、事業の可能性を最大化する」<br>
+                          属人的な営業から脱却し、データと戦略に基づいた「売れる<br>
+                          仕組み」を提供します。クライアントの事業成長を自社の喜び<br>
+                          とし、共に未来を切り拓くパートナーであり続けます。
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+            <section id="service">
+                <h2>事業紹介</h2>
+
+                    <div class="service-cards">
+
+                        <div class="service-card">
+                            <img src="images/service1.jpg" alt="IT・Webソリューション営業代行">
+                                <h3>IT・Webソリューション営業代行</h3>
+                                    <p>
+                                        SaaS、基幹システム、受託開発案件など、専門知識を要するIT商材に特化した
+                                        アウトバウンド・インバウンド営業を遂行します。
+                                    </p>
+                        </div>
+
+                        <div class="service-card">
+                            <img src="images/service2.jpg" alt="オンラインスクール・コンテンツ販売支援">
+                                <h3>オンラインスクール・コンテンツ販売支援</h3>
+                                    <p>
+                                        教育事業の成約率を最大化するため、リード獲得からクロージングまでのフローを最適化し、
+                                        高いLTV（顧客生涯価値）を実現します。
+                                    </p>
+                                    <a href="http://liplab.jp/HTML/techlab.html"
+                                        class="service-link"
+                                        target="_blank"
+                                        rel="noopener">
+                                        サービスページを見る→
+                                    </a>
+
+                        </div>
+
+                        <div class="service-card">
+                            <img src="images/service3.jpg" alt="副業・フリーランス案件マッチング営業">
+                                <h3>副業・フリーランス案件マッチング営業</h3>
+                                    <p>
+                                        企業と優秀な外部リソースをつなぐハブとなり、流動性の高い現代のワークスタイルに合わせた
+                                        最適な案件獲得を代行します。
+                                    </p>
+                        </div>
+
+                        <div class="service-card">
+                            <img src="images/service4.jpg" alt="セールスプロセス・コンサルティング">
+                                <h3>セールスプロセス・コンサルティング</h3>
+                                    <p>
+                                        ターゲット選定、トークスクリプト構築、CRM運用など、
+                                        組織全体の営業パフォーマンスを底上げする戦略立案を行います。
+                                    </p>
+                        </div>
+
+                    </div>
+            </section>
+
+            <section id="company">
+                <h2>会社概要</h2>
+                <table>
+                    <tr><th>会社名</th><td>合同会社セールスエージェンシー</td></tr>
+                    <tr><th>代表者</th><td>葛西　良</td></tr>
+                    <tr><th>創立</th><td>2026年2月5日</td></tr>
+                    <tr><th>資本金</th><td>10万円</td></tr>
+                    <tr><th>所在地</th><td>三重県四日市市東坂部町1266番地12B.N houseB-101</td></tr>
+                    <tr><th>電話番号</th><td>090-9202-3780</td></tr>
+                    <tr><th>メール</th><td>isaoyuko0629@gmail.com</td></tr>
+                    <tr><th>事業内容</th><td>オンラインスクール、法人向けシステム、個人向けシステムなどの営業代行並びにアポイント</td></tr>
+                </table>
+
+                <div class="map">
+                    <iframe
+                       src="https://www.google.com/maps?q=三重県四日市市東坂部町1266番地12&output=embed"
+                       loading="lazy"
+                       referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+                <div class="map-button">
+                    <div class="map">
+                        <a
+                          href="https://www.google.com/maps/search/?api=1&query=三重県四日市市東坂部町1266番地12%20B.N%20house%20B-101"
+                          target="_blank"
+                          rel="noopener">
+                          Google Mapsで開く
+                        </a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            ©2026 合同会社セールスエージェンシー. All rights reserved.
+        </footer>
+
+        <script src="js/script.js"></script>
+    </body>
+</html>
